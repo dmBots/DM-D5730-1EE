@@ -1,24 +1,21 @@
 # DM-D5730-1EE
 
+中文 | [EN](./README.en.md)
+
 ## 概述
-- 这里是 `DM-D5730-1EE` 直驱电机资料入口。
-- 当前目录提供说明书、二维图、三维模型和性能曲线，另有 EtherCAT 说明链接。
+
+这里是 $name 资料入口。资料目录已整理为统一结构，便于 Gitee 与 GitHub 双端维护。
 
 ## 文档 / 资源
-- [说明书/](说明书/) - 先看本地说明书资料。
-- [2D图纸/](2D图纸/) - 机械尺寸资料。
-- [3D模型/](3D模型/) - 结构集成模型。
-- [扭矩效率.png](扭矩效率.png) - 扭矩效率曲线。
-- [速度效率.png](速度效率.png) - 速度效率曲线。
-- [温升曲线.png](温升曲线.png) - 温升曲线。
-- EtherCAT 说明书：<https://gl1po2nscb.feishu.cn/wiki/YDCaw1BoKi8J9kkFuejc2v8znPe?fromScene=spaceOverview>
 
-## 快速开始
-- 先看 `说明书/`，确认接口和基本使用方式。
-- 如果你需要 EtherCAT 侧说明，再打开上面的 Feishu 文档链接。
-- 如果你在做结构集成，再看图纸和模型目录。
+- [manual/](manual/) - 说明书、数据手册和使用说明
+- [drawings/2d/](drawings/2d/) - 2D 图纸、尺寸图和原理图资料
+- [models/3d/](models/3d/) - 3D 模型和结构文件
+- [test-data/](test-data/) - 测试数据、性能曲线和验证资料
+- [release-notes/](release-notes/) - 版本说明和发布记录
 
-## 状态
-- ZH: 主版入口
-- EN: Translation pending
-- TBD: EtherCAT 细流程当前以外部文档为准
+## 结构规则
+
+- Gitee 默认 README.md 使用中文。
+- GitHub 默认 README.md 使用英文。
+- 子仓内部链接只使用统一后的目录，不依赖父仓路径。
